@@ -20,7 +20,7 @@ libgoogle-glog-dev
 
 ### Install Dependencies on Mac OS X
 ```sh
-brew install flags
+brew install gflags
 brew install glog
 brew install protobuf
 ```
